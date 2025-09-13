@@ -1,0 +1,8 @@
+/* Custom font style for Drosera look */
+body {
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.05em;
+}
+button {
+  font-family: inherit;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drosera Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-black text-white font-mono min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="p-6 text-center border-b border-gray-800">
+      <h1 class="text-3xl font-bold tracking-wider">
+        <span class="text-orange-500">DROSERA</span> DASHBOARD
+      </h1>
+      <p class="text-gray-400 mt-2 text-sm uppercase">
+        Simulated Points • Rank • $DRO
+      </p>
+    </header>
+
+    <!-- Main -->
+    <main class="flex-1 flex flex-col items-center justify-center px-4">
+      <div class="w-full max-w-md">
+        <!-- Search bar -->
+        <div class="flex border border-gray-700 rounded-md overflow-hidden">
+          <input
+            id="usernameInput"
+            type="text"
+            placeholder="Enter username..."
+            class="flex-1 px-4 py-3 bg-black text-lg outline-none"
+          />
+          <button
+            onclick="generateStats()"
+            class="bg-orange-600 hover:bg-orange-500 transition px-5 py-3 font-bold uppercase text-sm"
+          >
+            Search →
+          </button>
+        </div>
+
+        <!-- Results -->
+        <div id="results" class="mt-8 hidden">
+          <div class="border border-gray-700 rounded-md p-6 space-y-4 bg-black">
+            <h2
+              id="displayName"
+              class="text-2xl font-bold text-center text-orange-500"
+            ></h2>
+
+            <div class="grid gap-4">
+              <div class="p-4 border border-gray-700 rounded-md">
+                <h3 class="text-gray-400 text-xs uppercase">Points</h3>
+                <p id="points" class="text-xl font-bold"></p>
+              </div>
+              <div class="p-4 border border-gray-700 rounded-md">
+                <h3 class="text-gray-400 text-xs uppercase">Rank</h3>
+                <p id="rank" class="text-xl font-bold"></p>
+              </div>
+              <div class="p-4 border border-gray-700 rounded-md">
+                <h3 class="text-gray-400 text-xs uppercase">$DRO Allocation</h3>
+                <p id="dro" class="text-xl font-bold"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="p-4 text-center text-gray-500 text-xs border-t border-gray-800"
+    >
+      © 2025 Drosera • Simulation Only
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
